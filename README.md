@@ -81,6 +81,7 @@ I'm a **Software Engineering student at [1337](https://1337.ma) (42 Network)**. 
 
 [![GitHub](https://img.shields.io/badge/GitHub-mgarouj-181717?style=for-the-badge&logo=github)](https://github.com/mgarouj)
 [![42 Intra](https://img.shields.io/badge/42%20Intra-mgarouj-000000?style=for-the-badge&logo=42)](https://profile.intra.42.fr/users/mgarouj)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed%20Ali%20Garouj-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohammed-ali-garouj-0b4000356/)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00b4d8&height=100&section=footer" width="100%" />
 
