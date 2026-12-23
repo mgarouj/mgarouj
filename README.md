@@ -4,6 +4,7 @@
 
 Software engineering student at [1337](https://1337.ma) (42 Network) in Khouribga, Morocco.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-mgarouj.github.io-CF111C?style=flat-square)](https://mgarouj.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Ali_Garouj-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-ali-garouj-0b4000356/)
 [![42 Intra](https://img.shields.io/badge/42_Intra-mgarouj-000000?style=flat-square&logo=42&logoColor=white)](https://profile.intra.42.fr/users/mgarouj)
 
